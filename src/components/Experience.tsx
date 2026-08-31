@@ -7,32 +7,21 @@ export const Experience: React.FC = () => {
   return (
     <section id="experience" className="w-full max-w-6xl mx-auto px-3 sm:px-6 md:px-8 py-6 sm:py-12 border-t border-[#1A1A1A]/10">
       {/* Section Header */}
-      <motion.div 
-        initial={{ opacity: 0, y: 12 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.4 }}
-        className="mb-4 sm:mb-8"
-      >
+      <div className="mb-4 sm:mb-8">
         <p className="font-mono text-[10px] sm:text-xs font-bold uppercase tracking-widest text-[#1A1A1A] mb-1 sm:mb-2">
           03 — EXPERIENCE
         </p>
         <h2 className="text-xl sm:text-4xl md:text-5xl font-black font-heading uppercase text-[#1A1A1A] tracking-tight">
           Learning in public.
         </h2>
-      </motion.div>
+      </div>
 
       {/* Experience List - 2 Columns on all devices like desktop */}
       <div className="grid grid-cols-2 gap-2.5 sm:gap-5 md:gap-6">
-        {EXPERIENCES.map((exp, index) => (
-          <motion.div
+        {EXPERIENCES.map((exp) => (
+          <div
             key={exp.id}
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            whileHover={{ scale: 1.01 }}
-            transition={{ duration: 0.25, delay: index * 0.05 }}
-            className="framer-card p-3 sm:p-6 md:p-7 shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-white flex flex-col justify-between hover:border-[#3B82F6] transition-all min-h-[160px] sm:min-h-[240px]"
+            className="framer-card p-3 sm:p-6 md:p-7 shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-white flex flex-col justify-between hover:border-[#3B82F6] sm:hover:-translate-y-0.5 transition-all min-h-[160px] sm:min-h-[240px]"
           >
             <div>
               {/* Header with Icon & Date Badge */}
@@ -67,7 +56,7 @@ export const Experience: React.FC = () => {
                 </ul>
               )}
             </div>
-          </motion.div>
+          </div>
         ))}
       </div>
     </section>

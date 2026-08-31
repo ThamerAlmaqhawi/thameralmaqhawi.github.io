@@ -220,7 +220,7 @@ Projects:
    - Managed multiplayer platforms with SQL database architecture and custom server Lua/Java scripts, serving an active 2,600+ user community.
 
 Work Experience & Leadership:
-1. Technology Job Shadowing Intern @ HungerStation (2026 – Present):
+1. Technology Job Shadowing Intern @ HungerStation (Aug 2026):
    - Backend development for spatial office navigation web app; collaboration with senior engineers; presented to 300+ attendees.
 2. Founder & Leader @ Programming Club (2024 – 2025):
    - Organized algorithms workshops for 36 students; achieved 2nd place in Academic Teams.

@@ -169,8 +169,8 @@ export const EXPERIENCES: ExperienceItem[] = [
     role: "Technology Job Shadowing Intern",
     organization: "HungerStation",
     description: "Built an internal web app for locating rooms and roles, then presented the backend to 300+ attendees including senior leadership.",
-    date: "2026 — PRESENT",
-    isCurrent: true,
+    date: "AUG 2026",
+    isCurrent: false,
     highlights: [
       "Architected Node.js backend endpoints for spatial office navigation",
       "Collaborated with cross-functional engineering teams",

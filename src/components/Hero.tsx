@@ -46,14 +46,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
       </motion.div>
 
       {/* Hero Bento Cards Grid - Same division as desktop (12 columns) */}
-      <motion.div 
-        initial={{ opacity: 0, y: 16 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.4, delay: 0.1 }}
+      <div 
         className="grid grid-cols-12 gap-2.5 sm:gap-5"
       >
         {/* Card 1: Yellow Identity Card (5 columns) */}
-        <div className="col-span-5 framer-card-yellow p-3 sm:p-6 md:p-8 flex flex-col justify-between shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] group hover:scale-[1.015] transition-all duration-200 min-h-[160px] sm:min-h-[240px]">
+        <div className="col-span-5 framer-card-yellow p-3 sm:p-6 md:p-8 flex flex-col justify-between shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] group sm:hover:scale-[1.01] transition-all min-h-[160px] sm:min-h-[240px]">
           <div className="flex items-center justify-between mb-2 sm:mb-3">
             <span className="text-xl sm:text-3xl font-black font-heading text-[#1A1A1A]">*</span>
             <span className="px-2 py-0.5 sm:px-2.5 sm:py-0.5 rounded-full bg-white text-[#1A1A1A] border border-[#1A1A1A] text-[9px] sm:text-xs font-mono font-bold uppercase">
@@ -71,7 +68,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
         </div>
 
         {/* Card 2: Interactive Coding Visual Card (7 columns) */}
-        <div className="col-span-7 framer-card p-3 sm:p-6 md:p-8 flex flex-col justify-between shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-white hover:scale-[1.015] transition-all duration-200 min-h-[160px] sm:min-h-[240px]">
+        <div className="col-span-7 framer-card p-3 sm:p-6 md:p-8 flex flex-col justify-between shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-white sm:hover:scale-[1.01] transition-all min-h-[160px] sm:min-h-[240px]">
           <div className="flex items-center justify-between mb-1.5 sm:mb-3">
             <div className="flex items-center gap-1.5 sm:gap-2">
               <Terminal className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-[#3B82F6]" />
@@ -120,7 +117,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
         </div>
 
         {/* Card 3: Profile / Builder Card (8 columns) */}
-        <div className="col-span-8 framer-card p-3 sm:p-6 md:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-2.5 sm:gap-6 shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-white overflow-hidden hover:scale-[1.015] transition-all duration-200 min-h-[150px] sm:min-h-[220px]">
+        <div className="col-span-8 framer-card p-3 sm:p-6 md:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-2.5 sm:gap-6 shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-white overflow-hidden sm:hover:scale-[1.01] transition-all min-h-[150px] sm:min-h-[220px]">
           <div className="w-12 h-12 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-xl overflow-hidden border-2 border-[#1A1A1A] shrink-0 bg-[#FFD84D] shadow-[2px_2px_0px_#1A1A1A]">
             <img 
               src={PERSONAL_INFO.profileImage} 
@@ -149,7 +146,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
           href={PERSONAL_INFO.linkedin}
           target="_blank"
           rel="noopener noreferrer"
-          className="col-span-4 rounded-xl sm:rounded-2xl p-3 sm:p-6 md:p-8 flex flex-col justify-between shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-[#0A66C2] text-white hover:bg-[#084e96] transition-all duration-200 group cursor-pointer border border-[#1A1A1A] hover:scale-[1.015] min-h-[150px] sm:min-h-[220px]"
+          className="col-span-4 rounded-xl sm:rounded-2xl p-3 sm:p-6 md:p-8 flex flex-col justify-between shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[4px_4px_0px_#1A1A1A] bg-[#0A66C2] text-white hover:bg-[#084e96] transition-all group cursor-pointer border border-[#1A1A1A] sm:hover:scale-[1.01] min-h-[150px] sm:min-h-[220px]"
         >
           <div className="flex items-center justify-between w-full">
             <span className="font-mono text-[8px] sm:text-xs font-extrabold tracking-wider text-[#1A1A1A] uppercase bg-[#FFD84D] px-1.5 sm:px-2.5 py-0.5 rounded border border-[#1A1A1A]">
@@ -169,7 +166,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
             </span>
           </div>
         </a>
-      </motion.div>
+      </div>
     </section>
   );
 };

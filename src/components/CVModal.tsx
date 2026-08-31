@@ -9,8 +9,6 @@ interface CVModalProps {
 }
 
 export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
-  if (!isOpen) return null;
-
   const handlePrint = () => {
     try {
       window.focus();
@@ -22,14 +20,16 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
 
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto bg-black/60 backdrop-blur-sm">
-        <motion.div
-          id="printable-cv"
-          initial={{ opacity: 0, scale: 0.95, y: 15 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={{ opacity: 0, scale: 0.95, y: 15 }}
-          className="bg-white border-2 border-[#1A1A1A] rounded-2xl max-w-4xl w-full p-6 sm:p-10 shadow-[8px_8px_0px_#1A1A1A] relative max-h-[92vh] overflow-y-auto text-[#1A1A1A]"
-        >
+      {isOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto bg-black/60 backdrop-blur-xs">
+          <motion.div
+            id="printable-cv"
+            initial={{ opacity: 0, scale: 0.96, y: 8 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96, y: 8 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className="bg-white border-2 border-[#1A1A1A] rounded-2xl max-w-4xl w-full p-6 sm:p-10 shadow-[6px_6px_0px_#1A1A1A] sm:shadow-[8px_8px_0px_#1A1A1A] relative max-h-[92vh] overflow-y-auto text-[#1A1A1A]"
+          >
           {/* Top Bar Action Controls */}
           <div className="flex items-center justify-between border-b border-[#1A1A1A]/20 pb-4 mb-6 no-print">
             <div className="flex items-center gap-2">
@@ -216,6 +216,7 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
           </div>
         </motion.div>
       </div>
+      )}
     </AnimatePresence>
   );
 };

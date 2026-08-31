@@ -84,18 +84,17 @@ export const ChatDrawer: React.FC<ChatDrawerProps> = ({ isOpen, onClose }) => {
     sendQuery(input);
   };
 
-  if (!isOpen) return null;
-
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 flex justify-end bg-black/40 backdrop-blur-xs">
-        <motion.div
-          initial={{ x: '100%' }}
-          animate={{ x: 0 }}
-          exit={{ x: '100%' }}
-          transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-          className="w-full max-w-md h-full bg-white border-l-2 border-[#1A1A1A] flex flex-col shadow-2xl"
-        >
+      {isOpen && (
+        <div className="fixed inset-0 z-50 flex justify-end bg-black/40 backdrop-blur-xs">
+          <motion.div
+            initial={{ x: '100%' }}
+            animate={{ x: 0 }}
+            exit={{ x: '100%' }}
+            transition={{ duration: 0.25, ease: "easeOut" }}
+            className="w-full max-w-md h-full bg-white border-l-2 border-[#1A1A1A] flex flex-col shadow-2xl"
+          >
           {/* Header */}
           <div className="p-3.5 border-b border-[#1A1A1A] bg-[#FFD84D] flex items-center justify-between">
             <div className="flex items-center gap-2.5">
@@ -213,6 +212,7 @@ export const ChatDrawer: React.FC<ChatDrawerProps> = ({ isOpen, onClose }) => {
           </form>
         </motion.div>
       </div>
+      )}
     </AnimatePresence>
   );
 };

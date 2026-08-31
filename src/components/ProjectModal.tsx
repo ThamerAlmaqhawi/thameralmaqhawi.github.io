@@ -11,10 +11,8 @@ interface ProjectModalProps {
 export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
   const [copiedCode, setCopiedCode] = useState(false);
 
-  if (!project) return null;
-
   const handleCopyCode = () => {
-    if (project.codeSnippet) {
+    if (project?.codeSnippet) {
       navigator.clipboard.writeText(project.codeSnippet);
       setCopiedCode(true);
       setTimeout(() => setCopiedCode(false), 2000);
@@ -23,19 +21,21 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
 
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto bg-black/50 backdrop-blur-sm">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.95, y: 10 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={{ opacity: 0, scale: 0.95, y: 10 }}
-          className="bg-white border-2 border-[#1A1A1A] rounded-2xl max-w-3xl w-full p-6 sm:p-8 shadow-[8px_8px_0px_#1A1A1A] relative max-h-[90vh] overflow-y-auto"
-        >
+      {project && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto bg-black/60 backdrop-blur-xs">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96, y: 8 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96, y: 8 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className="bg-white border-2 border-[#1A1A1A] rounded-2xl max-w-3xl w-full p-5 sm:p-8 shadow-[6px_6px_0px_#1A1A1A] sm:shadow-[8px_8px_0px_#1A1A1A] relative max-h-[90vh] overflow-y-auto"
+          >
           {/* Close button */}
           <button
             onClick={onClose}
-            className="absolute top-5 right-5 p-2 rounded-full border border-[#1A1A1A] bg-[#ECECE8] hover:bg-[#FFD84D] text-[#1A1A1A] transition-colors cursor-pointer"
+            className="absolute top-4 right-4 sm:top-5 sm:right-5 p-1.5 sm:p-2 rounded-full border border-[#1A1A1A] bg-[#ECECE8] hover:bg-[#FFD84D] text-[#1A1A1A] transition-colors cursor-pointer"
           >
-            <X className="w-5 h-5" />
+            <X className="w-4 h-4 sm:w-5 sm:h-5" />
           </button>
 
           {/* Badge & Title */}
@@ -125,6 +125,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
           </div>
         </motion.div>
       </div>
+      )}
     </AnimatePresence>
   );
 };

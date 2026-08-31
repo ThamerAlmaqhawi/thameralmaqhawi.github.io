@@ -21,14 +21,14 @@
   border: 1px solid #1A1A1A;
   background-color: #FFFFFF;
   border-radius: 1rem;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .framer-card-yellow {
   border: 1px solid #1A1A1A;
   background-color: #FFD84D;
   border-radius: 1rem;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .framer-card-hover:hover {

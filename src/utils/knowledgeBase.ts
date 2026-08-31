@@ -81,7 +81,7 @@ Would you like more technical details on any of these projects?`;
   ) {
     return `💼 Work Experience & Leadership:
 
-1. 🏢 Technology Job Shadowing Intern @ HungerStation (2026 – Present):
+1. 🏢 Technology Job Shadowing Intern @ HungerStation (Aug 2026):
    • Engineered backend services for the spatial office navigation platform and presented the system to 300+ attendees.
 
 2. 💻 Founder & Leader — Programming Club (2024 – 2025):

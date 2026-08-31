@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Terminal as TerminalIcon, Maximize2, Minimize2, X, CornerDownLeft, Sparkles } from 'lucide-react';
-import { motion } from 'motion/react';
+import { motion, AnimatePresence } from 'motion/react';
 import { PERSONAL_INFO, PROJECTS, EXPERIENCES } from '../data/portfolioData';
 
 interface CLITerminalProps {
@@ -48,8 +48,6 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
   useEffect(() => {
     terminalEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [logs]);
-
-  if (!isOpen) return null;
 
   const handleCommand = (e: React.FormEvent) => {
     e.preventDefault();
@@ -222,15 +220,18 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/60 backdrop-blur-sm">
-      <motion.div
-        initial={{ opacity: 0, scale: 0.95 }}
-        animate={{ opacity: 1, scale: 1 }}
-        exit={{ opacity: 0, scale: 0.95 }}
-        className={`w-full max-w-4xl bg-[#0D1117] border-2 border-[#1A1A1A] rounded-2xl overflow-hidden shadow-[8px_8px_0px_#1A1A1A] transition-all duration-300 ${
-          isExpanded ? 'h-[85vh]' : 'h-[480px]'
-        } flex flex-col relative`}
-      >
+    <AnimatePresence>
+      {isOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/60 backdrop-blur-xs">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96, y: 8 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96, y: 8 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
+            className={`w-full max-w-4xl bg-[#0D1117] border-2 border-[#1A1A1A] rounded-2xl overflow-hidden shadow-[6px_6px_0px_#1A1A1A] sm:shadow-[8px_8px_0px_#1A1A1A] transition-all duration-300 ${
+              isExpanded ? 'h-[85vh]' : 'h-[480px]'
+            } flex flex-col relative`}
+          >
         {/* Terminal Titlebar (Mac-style) */}
         <div className="bg-[#161B22] px-4 py-3 border-b border-gray-800 flex items-center justify-between shrink-0 select-none">
           <div className="flex items-center gap-2">
@@ -304,5 +305,7 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
         </form>
       </motion.div>
     </div>
+    )}
+  </AnimatePresence>
   );
 };

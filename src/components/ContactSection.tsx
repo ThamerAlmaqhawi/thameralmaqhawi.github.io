@@ -12,11 +12,7 @@ interface ContactSectionProps {
 export const ContactSection: React.FC<ContactSectionProps> = ({ onCopyEmail, emailCopied, onOpenCV }) => {
   return (
     <section id="contact" className="w-full max-w-6xl mx-auto px-3 sm:px-6 md:px-8 py-6 sm:py-16 border-t border-[#1A1A1A]/10">
-      <motion.div 
-        initial={{ opacity: 0, y: 16 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.4 }}
+      <div 
         className="framer-card-yellow p-4 sm:p-8 md:p-12 shadow-[3px_3px_0px_#1A1A1A] sm:shadow-[5px_5px_0px_#1A1A1A] relative overflow-hidden"
       >
         {/* Section Index */}
@@ -79,7 +75,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onCopyEmail, ema
             </button>
           </div>
         </div>
-      </motion.div>
+      </div>
 
       {/* Footer info */}
       <footer className="mt-5 sm:mt-8 pt-3 sm:pt-4 border-t border-[#1A1A1A]/10 flex flex-row items-center justify-between gap-2 font-mono text-[10px] sm:text-xs text-[#1A1A1A]/60">
