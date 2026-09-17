@@ -82,16 +82,22 @@ Would you like more technical details on any of these projects?`;
     return `💼 Work Experience & Leadership:
 
 1. 🏢 Technology Job Shadowing Intern @ HungerStation (Aug 2026):
-   • Engineered backend services for the spatial office navigation platform and presented the system to 300+ attendees.
+   • Built an internal web app that helps employees locate rooms and roles; presented the backend project to 300+ attendees including senior leadership.
 
-2. 💻 Founder & Leader — Programming Club (2024 – 2025):
-   • Mentored 36 students in core algorithms and data structures; secured 2nd place in Academic Teams.
+2. 🚀 Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present):
+   • Lead technical initiatives and software projects, coordinating members’ strengths, roles, and professional growth.
 
-3. 💧 Co-Founder & Accountant @ Community Water Initiative (2021 – 2024):
-   • Managed logistics, budgets, and distribution of 2,500+ weekly water supplies.
+3. 💻 Founder & Leader — Programming Club @ Saud Al-Faisal Secondary School (Sep 2024 — Jun 2025):
+   • Delivered hands-on coding workshops to 36 students; guided the team to a 2nd-place finish in an Academic Teams Competition.
 
-4. 🇬🇧 Student Ambassador @ Bayswater Institute, UK (Sep – Dec 2023):
-   • Represented the institute during the UK academic exchange and guided international peers.`;
+4. 💧 Co-Founder & Accountant @ Community Water Initiative (Sep 2021 — Jun 2024):
+   • Co-founded a water distribution initiative delivering 2,500+ bottles weekly; managed finances, logistics, and volunteers.
+
+5. 🇬🇧 Student Ambassador — Bayswater (Internship) (Sep — Dec 2023):
+   • Represented the institute as an official ambassador during a UK study program in Liverpool, supporting events and guiding students.
+
+6. 🌐 Founder, Developer & Community Manager — Self-Initiated Project (Sep 2021 — Jun 2023):
+   • Built and managed SQL-backed platforms with custom scripts powering core functionality; grew and led an online community of 2,600+ members.`;
   }
 
   // Skills / Tech stack
@@ -106,9 +112,9 @@ Would you like more technical details on any of these projects?`;
   ) {
     return `🛠 Technical Skills & Toolbox:
 
-• Programming Languages: Python, C, C++, JavaScript, SQL, Lua, Java.
-• Frameworks & Tools: Node.js, Express, Flask, React, Git, RESTful APIs, Tailwind CSS.
-• Core Interests: Artificial Intelligence & ML, Backend Systems, Distributed Architecture, and Software Engineering.`;
+• Languages: Python, C, C++, JavaScript, SQL.
+• Technologies: Flask, HTML/CSS, Git.
+• Areas: Artificial Intelligence, Full-Stack Development.`;
   }
 
   // Contact / Socials

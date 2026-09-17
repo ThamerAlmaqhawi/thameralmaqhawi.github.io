@@ -209,30 +209,33 @@ Profile & Background:
 - LinkedIn: https://linkedin.com/in/thamer-almaqhawi
 
 Projects:
-1. Internal Employee Navigation Platform (HungerStation):
-   - Office interior mapping web application with room locations, high-res photos, occupant search, and seating layout.
-   - Built backend REST APIs in Node.js & Express; demoed live to 300+ employees and executive leadership.
-2. City Prediction AI Model (Harvard CS50AI Capstone):
-   - Probabilistic machine learning model in Python using Bayesian Networks predicting user city from unstructured behavioral logs.
-3. Full-Stack Event Booking Platform:
-   - High-throughput ticketing platform using C++, C#, and SQL with database transactions preventing concurrent double-booking.
-4. Online Games Platform:
-   - Managed multiplayer platforms with SQL database architecture and custom server Lua/Java scripts, serving an active 2,600+ user community.
+1. Full-Stack Event Booking Platform (CS50X Final Project · Oct — Nov 2025):
+   - Flask-based full-stack web app with user authentication, SQL database-backed event listings, and a complete booking flow with admin dashboard.
+2. City Prediction AI Model (CS50AI Final Project · Nov — Dec 2025):
+   - Python-based probabilistic AI model that predicts a user's city from behavioral and demographic data using Bayesian inference and machine learning techniques.
+3. Internal Employee Navigation Platform (HungerStation):
+   - Office interior mapping web application with room locations, high-res photos, occupant search, and seating layout using Node.js & Express.
+4. Online Games Platform & Community:
+   - Built and managed SQL-backed platforms with custom scripts; grew and led an online community of 2,600+ members.
 
 Work Experience & Leadership:
-1. Technology Job Shadowing Intern @ HungerStation (Aug 2026):
-   - Backend development for spatial office navigation web app; collaboration with senior engineers; presented to 300+ attendees.
-2. Founder & Leader @ Programming Club (2024 – 2025):
-   - Organized algorithms workshops for 36 students; achieved 2nd place in Academic Teams.
-3. Co-Founder & Accountant @ Community Water Initiative (2021 – 2024):
-   - Managed finances, logistics, and volunteers delivering 2,500+ water bottles weekly to local communities.
-4. Student Ambassador @ Bayswater Institute, UK (Sep – Dec 2023):
-   - Represented the institute during UK study abroad program; guided incoming international students.
+1. Technology Job Shadowing Intern @ HungerStation (Aug 2026, Riyadh, Saudi Arabia):
+   - Built an internal web app that helps employees locate rooms and roles; presented backend project to 300+ attendees including senior leadership.
+2. Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present, Dhahran, Saudi Arabia):
+   - Lead technical initiatives and software projects, coordinating members’ strengths, roles, and professional growth.
+3. Founder & Leader — Programming Club @ Saud Al-Faisal Secondary School (Sep 2024 — Jun 2025, Riyadh):
+   - Founded and led a school programming club, delivering hands-on coding workshops to 36 students; guided the team to a 2nd-place finish in an Academic Teams Competition.
+4. Co-Founder & Accountant — Community Water Initiative (Sep 2021 — Jun 2024, Riyadh):
+   - Co-founded a water distribution initiative delivering 2,500+ bottles weekly; managed finances, logistics, and volunteers.
+5. Student Ambassador — Bayswater (Internship) (Sep — Dec 2023, Liverpool, United Kingdom):
+   - Represented the institute as an official ambassador during a UK study program, supporting events and guiding students.
+6. Founder, Developer & Community Manager — Self-Initiated Project (Sep 2021 — Jun 2023):
+   - Built and managed SQL-backed platforms with custom scripts powering core functionality; grew and led an online community of 2,600+ members through content and engagement strategies.
 
 Technical Skills:
-- Languages: Python, C, C++, JavaScript, SQL, Lua, Java, HTML/CSS.
-- Frameworks & Tools: Node.js, Express, Flask, React, RESTful APIs, Git.
-- Domains: Artificial Intelligence, Full-Stack Development, Backend Architecture, Probabilistic Modeling.
+- Languages: Python, C, C++, JavaScript, SQL.
+- Technologies: Flask, HTML/CSS, Git.
+- Areas: Artificial Intelligence, Full-Stack Development.
 
 Behavioral Guidelines:
 - Primary Language: Respond in clear, articulate, professional English by default.

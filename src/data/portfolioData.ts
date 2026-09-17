@@ -21,13 +21,11 @@ export const PERSONAL_INFO = {
     {
       institution: "King Fahd University of Petroleum & Minerals (KFUPM)",
       degree: "B.S. in Computer Science",
-      period: "EXPECTED JUN 2030",
-      details: "Top tier engineering university in Dhahran, Saudi Arabia."
+      period: "EXPECTED JUN 2030"
     },
     {
       institution: "Saud Al-Faisal Secondary School",
-      degree: "High School Diploma",
-      gpa: "98.86%",
+      degree: "High School Diploma · 98.86%",
       period: "JUN 2026",
       scores: [
         "SAT: 1510/1600 (800/800 Math)",
@@ -36,23 +34,34 @@ export const PERSONAL_INFO = {
     }
   ],
   skills: {
-    languages: ["Python", "C", "C++", "JavaScript", "SQL", "Lua", "Java"],
-    technologies: ["Node.js", "Express", "Flask", "HTML/CSS", "Git", "REST APIs", "React"],
-    areas: ["Artificial Intelligence", "Full-Stack Development", "Backend Architecture", "Probabilistic Modeling"]
+    languages: ["Python", "C", "C++", "JavaScript", "SQL"],
+    technologies: ["Flask", "HTML/CSS", "Git"],
+    areas: ["Artificial Intelligence", "Full-Stack Development"]
   },
   certifications: [
     {
       issuer: "Harvard University",
-      title: "CS50x — Introduction to Computer Science",
-      date: "NOV 2025"
+      title: "CS50x — Introduction to Computer Science"
     },
     {
       issuer: "Harvard University",
-      title: "CS50AI — Introduction to AI with Python",
-      date: "DEC 2025"
+      title: "CS50AI — Introduction to AI with Python"
     }
   ]
 };
+
+export const CV_PROJECTS = [
+  {
+    title: "Full-Stack Event Booking Platform",
+    tagline: "CS50X FINAL PROJECT · OCT — NOV 2025",
+    description: "Flask-based full-stack web app with user authentication, SQL database-backed event listings, and a complete booking flow with admin dashboard."
+  },
+  {
+    title: "City Prediction AI Model",
+    tagline: "CS50AI FINAL PROJECT · NOV — DEC 2025",
+    description: "Python-based probabilistic AI model that predicts a user's city from behavioral and demographic data using Bayesian inference and machine learning techniques."
+  }
+];
 
 export const PROJECTS: Project[] = [
   {
@@ -85,16 +94,16 @@ app.get('/api/v1/rooms/:id', async (req, res) => {
   {
     id: "cs50ai-city-pred",
     number: "02",
-    badge: "02 / AI MODEL",
+    badge: "CS50AI FINAL PROJECT · NOV — DEC 2025",
     title: "City Prediction AI Model",
-    description: "Built a probabilistic AI model that predicts a user’s city from behavioral data as the final project for Harvard’s CS50AI course.",
-    longDescription: "A machine learning pipeline applying Bayesian Networks and Markov Decision Processes to classify probabilistic user geographic distributions based on activity logs, temporal trends, and behavioral patterns.",
-    technologies: ["AI", "PYTHON", "PROBABILITY", "CS50AI", "MACHINE LEARNING"],
+    description: "Python-based probabilistic AI model that predicts a user's city from behavioral and demographic data using Bayesian inference and machine learning techniques.",
+    longDescription: "A machine learning pipeline applying Bayesian Networks and probabilistic inference to classify user geographic distributions based on demographic and behavioral logs. Developed as the final project for Harvard's CS50AI.",
+    technologies: ["PYTHON", "AI", "BAYESIAN INFERENCE", "MACHINE LEARNING", "CS50AI"],
     features: [
       "Bayesian probabilistic estimation for location inference",
-      "Feature engineering from unstructured behavioral logs",
-      "High accuracy prediction benchmark across global dataset",
-      "Developed as the capstone project for Harvard CS50AI"
+      "Feature engineering from demographic & behavioral data",
+      "High accuracy prediction benchmark across dataset",
+      "Harvard CS50AI Capstone Project"
     ],
     codeSnippet: `import pomegranate as pg
 
@@ -110,43 +119,44 @@ def build_city_prob_model(user_behavior):
   {
     id: "event-booking",
     number: "03",
-    badge: "03 / FULL-STACK BUILD",
+    badge: "CS50X FINAL PROJECT · OCT — NOV 2025",
     title: "Full-Stack Event Booking Platform",
-    description: "Designed and built a full-stack web application for browsing and booking events, with user authentication, database-backed listings, and a complete booking workflow.",
-    longDescription: "A high-performance event management and ticketing platform featuring user authentication, interactive seating select, instant reservation processing, and automated receipt generation.",
-    technologies: ["C++", "C#", "FULL-STACK", "SQL", "NETWORKING"],
+    description: "Flask-based full-stack web app with user authentication, SQL database-backed event listings, and a complete booking flow with admin dashboard.",
+    longDescription: "A high-performance full-stack web application with user authentication, relational SQL database-backed event listings, and an end-to-end booking flow including admin dashboard management. Developed as the final project for Harvard's CS50x.",
+    technologies: ["FLASK", "PYTHON", "SQL", "HTML/CSS", "FULL-STACK"],
     features: [
       "User authentication and encrypted multi-role session management",
-      "Dynamic event directory with category filtering and seat pickers",
-      "Transaction safety and concurrent booking prevention",
-      "Optimized query execution for high throughput"
+      "Dynamic event listings backed by relational SQL database",
+      "Complete booking workflow and administrative dashboard",
+      "Harvard CS50x Capstone Project"
     ],
-    codeSnippet: `// Event Booking Logic C# Backend snippet
-public class BookingService {
-    public async Task<BookingResult> ProcessBookingAsync(int userId, int eventId, int seatNumber) {
-        using var transaction = await _db.Database.BeginTransactionAsync();
-        var isAvailable = await _db.Seats.AnyAsync(s => s.EventId == eventId && s.Number == seatNumber && !s.IsBooked);
-        if (!isAvailable) return BookingResult.Failed("Seat unavailable");
+    codeSnippet: `@app.route('/book', methods=['POST'])
+@login_required
+def book_event():
+    event_id = request.form.get('event_id')
+    user_id = session.get('user_id')
+    
+    # Check seat availability
+    event = db.execute("SELECT * FROM events WHERE id = ?", event_id)
+    if not event or event[0]['available_seats'] <= 0:
+        return jsonify({"error": "Event sold out"}), 400
         
-        await _db.Bookings.AddAsync(new Booking { UserId = userId, EventId = eventId, SeatNumber = seatNumber });
-        await _db.SaveChangesAsync();
-        await transaction.CommitAsync();
-        return BookingResult.Success();
-    }
-}`
+    db.execute("INSERT INTO bookings (user_id, event_id, booked_at) VALUES (?, ?, datetime('now'))", user_id, event_id)
+    db.execute("UPDATE events SET available_seats = available_seats - 1 WHERE id = ?", event_id)
+    return jsonify({"success": True, "message": "Booking confirmed"})`
   },
   {
     id: "games-community",
     number: "04",
     badge: "04 / COMMUNITY PLATFORM",
-    title: "Online Games Platform",
-    description: "Developed and managed online platforms with SQL databases and custom scripts, while growing and leading a community of 2,600+ members.",
-    longDescription: "An expansive multiplayer gaming architecture integrating custom player inventory systems, real-time sync with SQL databases, custom Lua server scripts, and community management.",
-    technologies: ["SQL", "SCRIPTS", "LUA", "HTML", "CSS", "JAVA"],
+    title: "Online Games Platform & Community",
+    description: "Built and managed SQL-backed platforms with custom scripts powering core functionality; grew and led an online community of 2,600+ members through content and engagement strategies.",
+    longDescription: "An expansive multiplayer gaming architecture integrating custom player inventory systems, real-time sync with SQL databases, custom Lua server scripts, and active leadership of 2,600+ members.",
+    technologies: ["SQL", "SCRIPTS", "LUA", "HTML", "CSS", "COMMUNITY"],
     features: [
       "Scaled and sustained an active gaming community of 2,600+ members",
-      "Custom server-side Lua & Java game mechanics scripting",
-      "SQL database administration for user records and game stats",
+      "Custom server-side Lua scripts powering core game functionality",
+      "SQL database administration for user records and stats",
       "Web interface for community leaderboards and updates"
     ],
     codeSnippet: `-- Custom Lua Server Game Script
@@ -167,50 +177,69 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "exp-1",
     role: "Technology Job Shadowing Intern",
-    organization: "HungerStation",
-    description: "Built an internal web app for locating rooms and roles, then presented the backend to 300+ attendees including senior leadership.",
+    organization: "HungerStation · Riyadh, Saudi Arabia",
+    description: "Built an internal web app that helps employees locate rooms and roles; presented the backend project to 300+ attendees including senior leadership.",
     date: "AUG 2026",
     isCurrent: false,
     highlights: [
-      "Architected Node.js backend endpoints for spatial office navigation",
-      "Collaborated with cross-functional engineering teams",
-      "Delivered live demonstration to 300+ staff members and executive leadership"
+      "Built an internal web app that helps employees locate rooms and roles",
+      "Presented backend project to 300+ attendees including senior leadership"
     ]
   },
   {
     id: "exp-2",
-    role: "Founder & Leader — Programming Club",
-    organization: "Academic Student Organization",
-    description: "Led hands-on coding workshops for 36 students and guided the team to a 2nd-place Academic Teams finish.",
-    date: "2024 — 2025",
+    role: "Development & Growth Committee Leader",
+    organization: "KFUPM Computer Club · Part-time · Dhahran, Saudi Arabia",
+    description: "Lead technical initiatives and software projects, coordinating members’ strengths, roles, and professional growth.",
+    date: "AUG 2026 — PRESENT",
+    isCurrent: true,
     highlights: [
-      "Designed curriculum for Python, data structures, and algorithms",
-      "Mentored 36 computer science and engineering students",
-      "Achieved 2nd place in national competitive academic challenge"
+      "Lead technical initiatives and software projects",
+      "Coordinating members’ strengths, roles, and professional growth"
     ]
   },
   {
     id: "exp-3",
-    role: "Co-Founder & Accountant — Community Water Initiative",
-    organization: "Social Impact Project",
-    description: "Co-founded a water distribution initiative delivering 2,500+ bottles weekly while managing finance, logistics, and volunteers.",
-    date: "2021 — 2024",
+    role: "Founder & Leader — Programming Club",
+    organization: "Saud Al-Faisal Secondary School · Riyadh",
+    description: "Founded and led a school programming club, delivering hands-on coding workshops to 36 students; guided the team to a 2nd-place finish in an Academic Teams Competition.",
+    date: "SEP 2024 — JUN 2025",
     highlights: [
-      "Distributed over 2,500+ water bottles every week to local communities",
-      "Managed project accounting, budget allocation, and supply chain logistics",
-      "Coordinated volunteer teams for field distribution"
+      "Delivering hands-on coding workshops to 36 students",
+      "Guided the team to a 2nd-place finish in an Academic Teams Competition"
     ]
   },
   {
     id: "exp-4",
-    role: "Student Ambassador — Bayswater Institute",
-    organization: "Bayswater Institute, UK",
-    description: "Supported institute events, guided students, and represented the institute as an official student ambassador during a study program in the UK.",
-    date: "SEP 2023 — DEC 2023",
+    role: "Co-Founder & Accountant — Community Water Initiative",
+    organization: "Riyadh",
+    description: "Co-founded a water distribution initiative delivering 2,500+ bottles weekly; managed finances, logistics, and volunteers.",
+    date: "SEP 2021 — JUN 2024",
     highlights: [
-      "Represented Bayswater Institute during study abroad program in the UK",
-      "Guided incoming international students through academic onboarding",
-      "Facilitated campus events and cross-cultural workshops"
+      "Delivering 2,500+ bottles weekly to local communities",
+      "Managed finances, logistics, and volunteers"
+    ]
+  },
+  {
+    id: "exp-5",
+    role: "Student Ambassador — Bayswater (Internship)",
+    organization: "Liverpool, United Kingdom",
+    description: "Represented the institute as an official ambassador during a UK study program, supporting events and guiding students.",
+    date: "SEP — DEC 2023",
+    highlights: [
+      "Represented the institute as an official ambassador during a UK study program",
+      "Supporting events and guiding students"
+    ]
+  },
+  {
+    id: "exp-6",
+    role: "Founder, Developer & Community Manager",
+    organization: "Self-Initiated Project",
+    description: "Built and managed SQL-backed platforms with custom scripts powering core functionality; grew and led an online community of 2,600+ members through content and engagement strategies.",
+    date: "SEP 2021 — JUN 2023",
+    highlights: [
+      "Built and managed SQL-backed platforms with custom scripts powering core functionality",
+      "Grew and led an online community of 2,600+ members through content and engagement strategies"
     ]
   }
 ];

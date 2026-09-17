@@ -37,9 +37,15 @@ export const Experience: React.FC = () => {
               </div>
 
               {/* Role / Title */}
-              <h3 className="text-xs sm:text-xl md:text-2xl font-bold font-heading text-[#1A1A1A] leading-tight mb-1.5 sm:mb-2">
+              <h3 className="text-xs sm:text-xl md:text-2xl font-bold font-heading text-[#1A1A1A] leading-tight mb-0.5 sm:mb-1">
                 {exp.role}
               </h3>
+
+              {exp.organization && (
+                <p className="text-[9px] sm:text-xs font-mono text-[#1A1A1A]/60 mb-1.5 sm:mb-2">
+                  {exp.organization}
+                </p>
+              )}
 
               <p className="text-[10px] sm:text-sm text-[#1A1A1A]/80 leading-relaxed font-sans mb-2 sm:mb-3">
                 {exp.description}

@@ -162,7 +162,7 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
           <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-1">
             <p className="text-[#FFD84D] font-bold">📜 Certifications & Honors:</p>
             {PERSONAL_INFO.certifications.map((c, idx) => (
-              <p key={idx}>• <span className="text-white font-bold">{c.issuer}:</span> {c.title} ({c.date})</p>
+              <p key={idx}>• <span className="text-white font-bold">{c.issuer}:</span> {c.title}</p>
             ))}
           </div>
         );
