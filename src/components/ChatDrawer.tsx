@@ -15,7 +15,7 @@ export const ChatDrawer: React.FC<ChatDrawerProps> = ({ isOpen, onClose }) => {
     {
       id: 'welcome',
       role: 'assistant',
-      content: "Hello! I'm Thamer's personal AI Assistant. Ask me anything about his software projects, experience at HungerStation, CS journey at KFUPM, standardized scores (1510 SAT with 800 Math), or technical skills.",
+      content: "Hello! I'm Thamer's personal AI Assistant. Ask me anything about his new venture Fernas (Co-Founder & CTO), software projects, experience at HungerStation, CS journey at KFUPM, standardized scores (1510 SAT with 800 Math), or technical skills.",
       timestamp: new Date()
     }
   ]);

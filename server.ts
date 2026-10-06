@@ -103,6 +103,11 @@ Would you like more technical details on any of these projects?`;
     query.includes("club") ||
     query.includes("bayswater") ||
     query.includes("water") ||
+    query.includes("fernas") ||
+    query.includes("فرناس") ||
+    query.includes("cto") ||
+    query.includes("founder") ||
+    query.includes("مؤسس") ||
     query.includes("leadership") ||
     query.includes("خبرة") ||
     query.includes("تدريب") ||
@@ -110,17 +115,26 @@ Would you like more technical details on any of these projects?`;
   ) {
     return `💼 Work Experience & Leadership:
 
-1. 🏢 Technology Job Shadowing Intern @ HungerStation (2026 – Present):
-   • Engineered backend services for the spatial office navigation platform and presented the system to 300+ attendees.
+1. 🚀 Co-Founder & CTO @ Fernas (Present):
+   • Co-founded the company and lead its technical direction, architecture, and product delivery.
 
-2. 💻 Founder & Leader — Programming Club (2024 – 2025):
-   • Mentored 36 students in core algorithms and data structures; secured 2nd place in Academic Teams.
+2. 🏢 Technology Job Shadowing Intern @ HungerStation (Aug 2026):
+   • Built an internal web app that helps employees locate rooms and roles; presented the backend project to 300+ attendees including senior leadership.
 
-3. 💧 Co-Founder & Accountant @ Community Water Initiative (2021 – 2024):
+3. 👥 Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present):
+   • Lead technical initiatives and software projects, coordinating members’ strengths, roles, and professional growth.
+
+4. 💻 Founder & Leader — Programming Club @ Saud Al-Faisal Secondary School (Sep 2024 — Jun 2025):
+   • Delivered hands-on coding workshops to 36 students; guided the team to a 2nd-place finish in an Academic Teams Competition.
+
+5. 💧 Co-Founder & Accountant @ Community Water Initiative (Sep 2021 — Jun 2024):
    • Managed logistics, budgets, and distribution of 2,500+ weekly water supplies.
 
-4. 🇬🇧 Student Ambassador @ Bayswater Institute, UK (Sep – Dec 2023):
-   • Represented the institute during the UK academic exchange and guided international peers.`;
+6. 🇬🇧 Student Ambassador — Bayswater (Internship) (Sep — Dec 2023):
+   • Represented the institute as an official ambassador during a UK study program in Liverpool, supporting events and guiding students.
+
+7. 🌐 Founder, Developer & Community Manager — Self-Initiated Project (Sep 2021 — Jun 2023):
+   • Built and managed SQL-backed platforms with custom scripts powering core functionality; grew and led an online community of 2,600+ members.`;
   }
 
   // Skills / Tech stack
@@ -195,7 +209,7 @@ Your goal is to answer questions from recruiters, engineers, professors, and vis
 
 Profile & Background:
 - Full Name: Thamer Almaqhawi (ثامر المقحوي)
-- Role: Computer Science Student at King Fahd University of Petroleum & Minerals (KFUPM) (Expected graduation: June 2030)
+- Current Roles: Co-Founder & CTO @ Fernas | Computer Science Student at King Fahd University of Petroleum & Minerals (KFUPM) (Expected graduation: June 2030)
 - High School: Saud Al-Faisal Secondary School with 98.86% GPA (June 2026)
 - Standardized Scores:
   • SAT: 1510 / 1600 (Perfect 800/800 Math score)
@@ -219,17 +233,19 @@ Projects:
    - Built and managed SQL-backed platforms with custom scripts; grew and led an online community of 2,600+ members.
 
 Work Experience & Leadership:
-1. Technology Job Shadowing Intern @ HungerStation (Aug 2026, Riyadh, Saudi Arabia):
+1. Co-Founder & CTO @ Fernas (Present):
+   - Co-founded the company and lead its technical direction, architecture, and product delivery.
+2. Technology Job Shadowing Intern @ HungerStation (Aug 2026, Riyadh, Saudi Arabia):
    - Built an internal web app that helps employees locate rooms and roles; presented backend project to 300+ attendees including senior leadership.
-2. Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present, Dhahran, Saudi Arabia):
+3. Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present, Dhahran, Saudi Arabia):
    - Lead technical initiatives and software projects, coordinating members’ strengths, roles, and professional growth.
-3. Founder & Leader — Programming Club @ Saud Al-Faisal Secondary School (Sep 2024 — Jun 2025, Riyadh):
+4. Founder & Leader — Programming Club @ Saud Al-Faisal Secondary School (Sep 2024 — Jun 2025, Riyadh):
    - Founded and led a school programming club, delivering hands-on coding workshops to 36 students; guided the team to a 2nd-place finish in an Academic Teams Competition.
-4. Co-Founder & Accountant — Community Water Initiative (Sep 2021 — Jun 2024, Riyadh):
+5. Co-Founder & Accountant — Community Water Initiative (Sep 2021 — Jun 2024, Riyadh):
    - Co-founded a water distribution initiative delivering 2,500+ bottles weekly; managed finances, logistics, and volunteers.
-5. Student Ambassador — Bayswater (Internship) (Sep — Dec 2023, Liverpool, United Kingdom):
+6. Student Ambassador — Bayswater (Internship) (Sep — Dec 2023, Liverpool, United Kingdom):
    - Represented the institute as an official ambassador during a UK study program, supporting events and guiding students.
-6. Founder, Developer & Community Manager — Self-Initiated Project (Sep 2021 — Jun 2023):
+7. Founder, Developer & Community Manager — Self-Initiated Project (Sep 2021 — Jun 2023):
    - Built and managed SQL-backed platforms with custom scripts powering core functionality; grew and led an online community of 2,600+ members through content and engagement strategies.
 
 Technical Skills:

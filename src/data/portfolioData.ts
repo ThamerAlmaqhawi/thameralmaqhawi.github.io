@@ -2,7 +2,7 @@ import { Project, ExperienceItem } from '../types';
 
 export const PERSONAL_INFO = {
   name: "THAMER ALMAQHAWI",
-  role: "CS STUDENT / KFUPM",
+  role: "CO-FOUNDER & CTO @ FERNAS · CS @ KFUPM",
   tagline: "CODE WITH CURIOSITY. BUILD WITH PURPOSE.",
   welcomeBadge: "WELCOME, I’M THAMER.",
   university: "Computer Science student at KFUPM.",
@@ -174,6 +174,17 @@ end)`
 ];
 
 export const EXPERIENCES: ExperienceItem[] = [
+  {
+    id: "exp-fernas",
+    role: "Co-Founder & CTO",
+    organization: "Fernas",
+    description: "Co-founded the company and lead its technical direction, architecture, and product delivery.",
+    date: "PRESENT",
+    isCurrent: true,
+    highlights: [
+      "Co-founded the company and lead its technical direction, architecture, and product delivery."
+    ]
+  },
   {
     id: "exp-1",
     role: "Technology Job Shadowing Intern",

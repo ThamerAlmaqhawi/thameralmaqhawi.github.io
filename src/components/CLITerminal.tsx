@@ -85,7 +85,7 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
         outputNode = (
           <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-1">
             <p className="text-[#FFD84D] font-bold">Thamer Almaqhawi</p>
-            <p>Computer Science Student at King Fahd University of Petroleum & Minerals (KFUPM).</p>
+            <p>Co-Founder & CTO @ Fernas · Computer Science Student @ KFUPM</p>
             <p className="text-[#3B82F6]">Motto: {PERSONAL_INFO.motto}</p>
           </div>
         );

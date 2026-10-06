@@ -54,16 +54,22 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
           <div className="flex items-center justify-between mb-2 sm:mb-3">
             <span className="text-xl sm:text-3xl font-black font-heading text-[#1A1A1A]">*</span>
             <span className="px-2 py-0.5 sm:px-2.5 sm:py-0.5 rounded-full bg-white text-[#1A1A1A] border border-[#1A1A1A] text-[9px] sm:text-xs font-mono font-bold uppercase">
-              KFUPM
+              FERNAS · KFUPM
             </span>
           </div>
           <div>
+            {/* Placed above Computer Science @ KFUPM */}
             <h2 className="text-xs sm:text-2xl md:text-3xl font-extrabold font-heading text-[#1A1A1A] leading-tight">
-              Computer Science @ KFUPM
+              Co-Founder & CTO @ Fernas
             </h2>
-            <p className="text-[10px] sm:text-sm text-[#1A1A1A]/80 font-sans mt-0.5 sm:mt-1">
-              {PERSONAL_INFO.location}
-            </p>
+            <div className="mt-1.5 sm:mt-2.5 pt-1.5 sm:pt-2.5 border-t border-[#1A1A1A]/20">
+              <p className="text-[10px] sm:text-base md:text-lg font-bold font-heading text-[#1A1A1A]/90 leading-snug">
+                Computer Science @ KFUPM
+              </p>
+              <p className="text-[9px] sm:text-xs text-[#1A1A1A]/75 font-sans mt-0.5">
+                {PERSONAL_INFO.location}
+              </p>
+            </div>
           </div>
         </div>
 
@@ -130,7 +136,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
           <div className="flex flex-col justify-center text-left min-w-0">
             <div className="inline-flex items-center gap-1.5 text-[9px] sm:text-xs font-mono font-bold text-[#3B82F6] uppercase mb-0.5 sm:mb-1">
               <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-500"></span>
-              BUILDER & SOFTWARE DEVELOPER
+              CO-FOUNDER & CTO · SOFTWARE ENGINEER
             </div>
             <h3 className="text-xs sm:text-xl md:text-2xl font-bold font-heading text-[#1A1A1A] leading-snug mb-0.5 sm:mb-1.5">
               Building practical software with clean architectures.

@@ -74,6 +74,11 @@ Would you like more technical details on any of these projects?`;
     query.includes("club") ||
     query.includes("bayswater") ||
     query.includes("water") ||
+    query.includes("fernas") ||
+    query.includes("فرناس") ||
+    query.includes("cto") ||
+    query.includes("founder") ||
+    query.includes("مؤسس") ||
     query.includes("leadership") ||
     query.includes("خبرة") ||
     query.includes("تدريب") ||
@@ -81,22 +86,25 @@ Would you like more technical details on any of these projects?`;
   ) {
     return `💼 Work Experience & Leadership:
 
-1. 🏢 Technology Job Shadowing Intern @ HungerStation (Aug 2026):
+1. 🚀 Co-Founder & CTO @ Fernas (Present):
+   • Co-founded the company and lead its technical direction, architecture, and product delivery.
+
+2. 🏢 Technology Job Shadowing Intern @ HungerStation (Aug 2026):
    • Built an internal web app that helps employees locate rooms and roles; presented the backend project to 300+ attendees including senior leadership.
 
-2. 🚀 Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present):
+3. 👥 Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present):
    • Lead technical initiatives and software projects, coordinating members’ strengths, roles, and professional growth.
 
-3. 💻 Founder & Leader — Programming Club @ Saud Al-Faisal Secondary School (Sep 2024 — Jun 2025):
+4. 💻 Founder & Leader — Programming Club @ Saud Al-Faisal Secondary School (Sep 2024 — Jun 2025):
    • Delivered hands-on coding workshops to 36 students; guided the team to a 2nd-place finish in an Academic Teams Competition.
 
-4. 💧 Co-Founder & Accountant @ Community Water Initiative (Sep 2021 — Jun 2024):
+5. 💧 Co-Founder & Accountant @ Community Water Initiative (Sep 2021 — Jun 2024):
    • Co-founded a water distribution initiative delivering 2,500+ bottles weekly; managed finances, logistics, and volunteers.
 
-5. 🇬🇧 Student Ambassador — Bayswater (Internship) (Sep — Dec 2023):
+6. 🇬🇧 Student Ambassador — Bayswater (Internship) (Sep — Dec 2023):
    • Represented the institute as an official ambassador during a UK study program in Liverpool, supporting events and guiding students.
 
-6. 🌐 Founder, Developer & Community Manager — Self-Initiated Project (Sep 2021 — Jun 2023):
+7. 🌐 Founder, Developer & Community Manager — Self-Initiated Project (Sep 2021 — Jun 2023):
    • Built and managed SQL-backed platforms with custom scripts powering core functionality; grew and led an online community of 2,600+ members.`;
   }
 
@@ -138,12 +146,12 @@ Would you like more technical details on any of these projects?`;
   }
 
   // General Intro fallback
-  return `Hello! I am Thamer Almaqhawi's AI Assistant. Thamer is a Computer Science student at King Fahd University of Petroleum & Minerals (KFUPM), passionate about software engineering, backend architecture, and AI.
+  return `Hello! I am Thamer Almaqhawi's AI Assistant. Thamer is the Co-Founder & CTO @ Fernas and a Computer Science student at King Fahd University of Petroleum & Minerals (KFUPM), passionate about software engineering, system architecture, and AI.
 
 You can ask me about:
-• 🚀 His Projects (HungerStation app, Harvard CS50AI Model, Ticket Platform)
-• 🎓 Academic journey @ KFUPM & Standardized Scores (1510 SAT with perfect 800 Math)
+• 🚀 Fernas (Co-Founder & CTO) and Software Projects
 • 💼 Experience at HungerStation & Leadership
+• 🎓 Academic journey @ KFUPM & Standardized Scores (1510 SAT with perfect 800 Math)
 • 📬 How to reach, hire, or connect with him
 
 What would you like to know?`;

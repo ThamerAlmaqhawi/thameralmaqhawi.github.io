@@ -37,7 +37,7 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
                   CURRICULUM VITAE
                 </span>
                 <span className="text-xs font-mono text-gray-500 hidden sm:inline">
-                  Thamer Almaqhawi — KFUPM CS Student
+                  Thamer Almaqhawi — Co-Founder & CTO @ Fernas · KFUPM
                 </span>
               </div>
 
