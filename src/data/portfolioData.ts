@@ -46,11 +46,20 @@ export const PERSONAL_INFO = {
     {
       issuer: "Harvard University",
       title: "CS50AI — Introduction to AI with Python"
+    },
+    {
+      issuer: "IBM SkillsBuild (2026)",
+      title: "Data Fundamentals · AI Fundamentals · Cybersecurity Fundamentals"
     }
   ]
 };
 
 export const CV_PROJECTS = [
+  {
+    title: "Office Navigation Web App",
+    tagline: "HUNGERSTATION · AUG 2026",
+    description: "Developed an internal web application that helps employees navigate office spaces by providing room locations, images, and room information. Primarily contributed to backend development using Node.js while collaborating with a cross-functional team."
+  },
   {
     title: "Full-Stack Event Booking Platform",
     tagline: "CS50X FINAL PROJECT · OCT — NOV 2025",
@@ -177,12 +186,14 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "exp-fernas",
     role: "Co-Founder & CTO",
-    organization: "Fernas",
-    description: "Co-founded the company and lead its technical direction, architecture, and product delivery.",
+    organization: "Fernas · Venture Studio",
+    description: "Co-founded a venture studio developing 6 startup products and 2 research works under FernasLabs; directing technical architecture, technology strategy, and engineering delivery.",
     date: "PRESENT",
     isCurrent: true,
     highlights: [
-      "Co-founded the company and lead its technical direction, architecture, and product delivery."
+      "Venture Studio (6 Projects): LinkU, MenaBonka, KFUPM Masar, Scalendars, Haq (FinTech), and an exploratory prototype.",
+      "FernasLabs (2 Research Works): Post-Quantum Computing research and an active prototype research project.",
+      "Chief Technology Officer (CTO): Leading technical direction, systems architecture, and engineering execution across all ventures."
     ]
   },
   {

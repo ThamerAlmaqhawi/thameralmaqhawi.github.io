@@ -90,12 +90,13 @@ Would you like more technical details on any of these projects?`;
 • 🏫 High School: Saud Al-Faisal Secondary School with a 98.86% GPA.
 • 📊 SAT International: 1510 / 1600 (Perfect 800/800 Math Score).
 • 🌐 IELTS Academic: Overall 7.5 / 9.0 Band score.
-• 📜 Harvard University Certifications:
+• 📜 Certifications & Honors:
    - Harvard CS50x: Introduction to Computer Science (Nov 2025)
-   - Harvard CS50AI: Introduction to Artificial Intelligence with Python (Dec 2025)`;
+   - Harvard CS50AI: Introduction to Artificial Intelligence with Python (Dec 2025)
+   - IBM SkillsBuild (2026): Data Fundamentals · AI Fundamentals · Cybersecurity Fundamentals`;
   }
 
-  // Experience / Jobs / Internships
+  // Experience / Jobs / Internships / Fernas
   if (
     query.includes("experience") ||
     query.includes("intern") ||
@@ -108,6 +109,17 @@ Would you like more technical details on any of these projects?`;
     query.includes("cto") ||
     query.includes("founder") ||
     query.includes("مؤسس") ||
+    query.includes("venture") ||
+    query.includes("فنتشر") ||
+    query.includes("labs") ||
+    query.includes("quantum") ||
+    query.includes("كوانتم") ||
+    query.includes("linku") ||
+    query.includes("menabonka") ||
+    query.includes("scalendars") ||
+    query.includes("masar") ||
+    query.includes("haq") ||
+    query.includes("fintech") ||
     query.includes("leadership") ||
     query.includes("خبرة") ||
     query.includes("تدريب") ||
@@ -115,8 +127,11 @@ Would you like more technical details on any of these projects?`;
   ) {
     return `💼 Work Experience & Leadership:
 
-1. 🚀 Co-Founder & CTO @ Fernas (Present):
-   • Co-founded the company and lead its technical direction, architecture, and product delivery.
+1. 🚀 Co-Founder & CTO @ Fernas · Venture Studio (Present):
+   • Fernas is a Venture Studio building 6 startup projects and 2 research works under FernasLabs.
+   • Thamer serves as Co-Founder & CTO, leading technical architecture, systems engineering, and engineering delivery across the studio ecosystem.
+   • Studio Projects (6): LinkU, MenaBonka, KFUPM Masar, Scalendars, Haq (FinTech), and an exploratory prototype.
+   • FernasLabs Research (2): Post-Quantum Computing (البوست كوانتم كمبيوتر) research, and an active deep-tech exploratory prototype.
 
 2. 🏢 Technology Job Shadowing Intern @ HungerStation (Aug 2026):
    • Built an internal web app that helps employees locate rooms and roles; presented the backend project to 300+ attendees including senior leadership.
@@ -214,27 +229,31 @@ Profile & Background:
 - Standardized Scores:
   • SAT: 1510 / 1600 (Perfect 800/800 Math score)
   • IELTS Academic: 7.5 / 9.0 Band score
-- Harvard University Certifications:
-  • CS50x — Introduction to Computer Science (Nov 2025)
-  • CS50AI — Introduction to Artificial Intelligence with Python (Dec 2025)
+- Harvard & Professional Certifications:
+  • Harvard University: CS50x — Introduction to Computer Science (Nov 2025)
+  • Harvard University: CS50AI — Introduction to Artificial Intelligence with Python (Dec 2025)
+  • IBM SkillsBuild (2026): Data Fundamentals · AI Fundamentals · Cybersecurity Fundamentals
 - Location: Dhahran & Riyadh, Saudi Arabia
 - Email: thamer5800@gmail.com
 - Phone: +966 50 185 8513
 - LinkedIn: https://linkedin.com/in/thamer-almaqhawi
 
 Projects:
-1. Full-Stack Event Booking Platform (CS50X Final Project · Oct — Nov 2025):
+1. Office Navigation Web App (HungerStation · Aug 2026):
+   - Internal office spatial navigation web application locating desks, rooms, images, and occupancy using Node.js & Express with cross-functional teams.
+2. Full-Stack Event Booking Platform (CS50X Final Project · Oct — Nov 2025):
    - Flask-based full-stack web app with user authentication, SQL database-backed event listings, and a complete booking flow with admin dashboard.
-2. City Prediction AI Model (CS50AI Final Project · Nov — Dec 2025):
+3. City Prediction AI Model (CS50AI Final Project · Nov — Dec 2025):
    - Python-based probabilistic AI model that predicts a user's city from behavioral and demographic data using Bayesian inference and machine learning techniques.
-3. Internal Employee Navigation Platform (HungerStation):
-   - Office interior mapping web application with room locations, high-res photos, occupant search, and seating layout using Node.js & Express.
 4. Online Games Platform & Community:
    - Built and managed SQL-backed platforms with custom scripts; grew and led an online community of 2,600+ members.
 
 Work Experience & Leadership:
-1. Co-Founder & CTO @ Fernas (Present):
-   - Co-founded the company and lead its technical direction, architecture, and product delivery.
+1. Co-Founder & CTO @ Fernas · Venture Studio (Present):
+   - Fernas is a Venture Studio building 6 startup projects and 2 research works under FernasLabs.
+   - Thamer is Co-Founder & CTO, leading technical direction, architecture, engineering execution, and product delivery across all projects.
+   - 6 Studio Projects: LinkU, MenaBonka, KFUPM Masar, Scalendars, Haq (FinTech), and an exploratory prototype.
+   - 2 FernasLabs Research Initiatives: Post-Quantum Computing (البوست كوانتم كمبيوتر) research and an active deep-tech exploratory prototype.
 2. Technology Job Shadowing Intern @ HungerStation (Aug 2026, Riyadh, Saudi Arabia):
    - Built an internal web app that helps employees locate rooms and roles; presented backend project to 300+ attendees including senior leadership.
 3. Development & Growth Committee Leader @ KFUPM Computer Club (Aug 2026 — Present, Dhahran, Saudi Arabia):

@@ -61,6 +61,35 @@ export const Experience: React.FC = () => {
                   ))}
                 </ul>
               )}
+
+              {exp.id === 'exp-fernas' && (
+                <div className="mt-3 pt-2.5 border-t border-[#1A1A1A]/10 space-y-2">
+                  <div>
+                    <span className="text-[8px] sm:text-[10px] font-mono font-bold uppercase tracking-wider text-[#3B82F6] block mb-1">
+                      Studio Projects (6):
+                    </span>
+                    <div className="flex flex-wrap gap-1">
+                      {['LinkU', 'MenaBonka', 'KFUPM Masar', 'Scalendars', 'Haq (FinTech)', 'Research Prototype'].map((p) => (
+                        <span key={p} className="text-[8px] sm:text-[10px] font-mono px-1.5 py-0.5 rounded bg-blue-50 text-blue-900 border border-blue-200">
+                          {p}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <span className="text-[8px] sm:text-[10px] font-mono font-bold uppercase tracking-wider text-purple-600 block mb-1">
+                      FernasLabs Research (2):
+                    </span>
+                    <div className="flex flex-wrap gap-1">
+                      {['Post-Quantum Computing', 'Exploratory Prototype'].map((r) => (
+                        <span key={r} className="text-[8px] sm:text-[10px] font-mono px-1.5 py-0.5 rounded bg-purple-50 text-purple-900 border border-purple-200">
+                          {r}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         ))}

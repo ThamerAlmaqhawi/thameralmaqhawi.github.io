@@ -60,12 +60,13 @@ Would you like more technical details on any of these projects?`;
 • 🏫 High School: Saud Al-Faisal Secondary School with a 98.86% GPA.
 • 📊 SAT International: 1510 / 1600 (Perfect 800/800 Math Score).
 • 🌐 IELTS Academic: Overall 7.5 / 9.0 Band score.
-• 📜 Harvard University Certifications:
+• 📜 Certifications & Honors:
    - Harvard CS50x: Introduction to Computer Science (Nov 2025)
-   - Harvard CS50AI: Introduction to Artificial Intelligence with Python (Dec 2025)`;
+   - Harvard CS50AI: Introduction to Artificial Intelligence with Python (Dec 2025)
+   - IBM SkillsBuild (2026): Data Fundamentals · AI Fundamentals · Cybersecurity Fundamentals`;
   }
 
-  // Experience / Jobs / Internships
+  // Experience / Jobs / Internships / Fernas
   if (
     query.includes("experience") ||
     query.includes("intern") ||
@@ -79,6 +80,17 @@ Would you like more technical details on any of these projects?`;
     query.includes("cto") ||
     query.includes("founder") ||
     query.includes("مؤسس") ||
+    query.includes("venture") ||
+    query.includes("فنتشر") ||
+    query.includes("labs") ||
+    query.includes("quantum") ||
+    query.includes("كوانتم") ||
+    query.includes("linku") ||
+    query.includes("menabonka") ||
+    query.includes("scalendars") ||
+    query.includes("masar") ||
+    query.includes("haq") ||
+    query.includes("fintech") ||
     query.includes("leadership") ||
     query.includes("خبرة") ||
     query.includes("تدريب") ||
@@ -86,8 +98,11 @@ Would you like more technical details on any of these projects?`;
   ) {
     return `💼 Work Experience & Leadership:
 
-1. 🚀 Co-Founder & CTO @ Fernas (Present):
-   • Co-founded the company and lead its technical direction, architecture, and product delivery.
+1. 🚀 Co-Founder & CTO @ Fernas · Venture Studio (Present):
+   • Fernas is a Venture Studio building 6 active startup products and 2 deep-tech research works under FernasLabs.
+   • Thamer serves as Co-Founder & CTO, leading technical architecture, systems engineering, and product delivery across the entire studio ecosystem.
+   • Studio Projects (6): LinkU, MenaBonka, KFUPM Masar, Scalendars, Haq (FinTech), and an exploratory prototype.
+   • FernasLabs Research (2): Post-Quantum Computing (البوست كوانتم كمبيوتر) research, and an active deep-tech exploratory prototype.
 
 2. 🏢 Technology Job Shadowing Intern @ HungerStation (Aug 2026):
    • Built an internal web app that helps employees locate rooms and roles; presented the backend project to 300+ attendees including senior leadership.

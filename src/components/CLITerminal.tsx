@@ -73,9 +73,28 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
               <div><span className="text-emerald-400 font-bold">certifications</span> - Harvard CS50</div>
               <div><span className="text-emerald-400 font-bold">contact</span> - Email & LinkedIn</div>
               <div><span className="text-emerald-400 font-bold">cv</span> - Open Full CV</div>
+              <div><span className="text-emerald-400 font-bold">fernas</span> - Fernas Studio & Labs</div>
               <div><span className="text-emerald-400 font-bold">ai</span> - Launch Gemini AI Chat</div>
               <div><span className="text-emerald-400 font-bold">clear</span> - Clear Screen</div>
               <div><span className="text-emerald-400 font-bold">whoami</span> - User Identity</div>
+            </div>
+          </div>
+        );
+        break;
+
+      case 'fernas':
+        outputNode = (
+          <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-2">
+            <p className="text-[#FFD84D] font-bold">🚀 Fernas · Venture Studio & FernasLabs</p>
+            <p className="text-white">Role: <span className="text-emerald-400 font-bold">Co-Founder & CTO</span></p>
+            <div className="border-l-2 border-[#3B82F6] pl-2 space-y-1">
+              <p className="text-[#3B82F6] font-bold">Studio Projects (6):</p>
+              <p className="text-gray-300">• LinkU, MenaBonka, KFUPM Masar, Scalendars, Haq (FinTech), Research Prototype</p>
+            </div>
+            <div className="border-l-2 border-purple-400 pl-2 space-y-1">
+              <p className="text-purple-400 font-bold">FernasLabs Research (2):</p>
+              <p className="text-gray-300">• Post-Quantum Computing (البوست كوانتم كمبيوتر)</p>
+              <p className="text-gray-300">• Deep-Tech Prototype</p>
             </div>
           </div>
         );

@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, Printer, Mail, Phone, MapPin, Linkedin } from 'lucide-react';
+import { X, Printer, Download, Mail, Phone, MapPin, Linkedin, FileText } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { PERSONAL_INFO, EXPERIENCES, CV_PROJECTS } from '../data/portfolioData';
 
@@ -42,13 +42,23 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
               </div>
 
               <div className="flex items-center gap-2">
+                <a
+                  href="/Thamer_s_Resume.pdf"
+                  download="Thamer_Almaqhawi_Resume.pdf"
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#1A1A1A] bg-[#FFD84D] hover:bg-[#FFE37A] transition-colors text-xs font-bold font-heading cursor-pointer text-[#1A1A1A]"
+                  title="Download Original PDF"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  <span className="hidden xs:inline">Download PDF</span>
+                </a>
+
                 <button
                   onClick={handlePrint}
                   className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#1A1A1A] bg-[#ECECE8] hover:bg-[#FFD84D] transition-colors text-xs font-bold font-heading cursor-pointer"
                   title="Print / Save PDF"
                 >
                   <Printer className="w-3.5 h-3.5" />
-                  <span className="hidden xs:inline">Print / Save PDF</span>
+                  <span className="hidden xs:inline">Print</span>
                 </button>
 
                 <button
@@ -205,23 +215,50 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
                 <h2 className="text-xs font-bold uppercase tracking-wider text-[#1A1A1A] mb-3 pb-1 border-b border-[#1A1A1A]/20">
                   CERTIFICATIONS
                 </h2>
-                <p className="text-xs text-[#1A1A1A]/90 leading-relaxed">
-                  <span className="font-bold">Harvard University:</span> CS50x — Introduction to Computer Science &nbsp;·&nbsp; CS50AI — Introduction to AI with Python
-                </p>
+                <div className="space-y-1.5 text-xs text-[#1A1A1A]/90 leading-relaxed">
+                  <p>
+                    <span className="font-bold">Harvard University:</span> CS50x · CS50AI
+                  </p>
+                  <p>
+                    <span className="font-bold">IBM SkillsBuild (2026):</span> Data Fundamentals · AI Fundamentals · Cybersecurity Fundamentals
+                  </p>
+                </div>
               </div>
             </div>
 
             {/* Footer controls */}
-            <div className="mt-8 pt-4 border-t border-[#1A1A1A]/20 flex items-center justify-between no-print">
-              <span className="text-xs font-mono text-gray-500">
-                Official CV — Thamer Almaqhawi
-              </span>
-              <button
-                onClick={onClose}
-                className="px-6 py-2 rounded-xl bg-[#1A1A1A] text-white hover:bg-[#3B82F6] font-extrabold font-heading text-sm transition-colors cursor-pointer"
-              >
-                Close CV
-              </button>
+            <div className="mt-8 pt-4 border-t border-[#1A1A1A]/20 flex flex-wrap items-center justify-between gap-3 no-print">
+              <div className="flex items-center gap-2">
+                <span className="text-xs font-mono text-gray-500">
+                  Official CV — Thamer Almaqhawi
+                </span>
+                <span className="text-xs text-gray-300 hidden sm:inline">|</span>
+                <a
+                  href="/Thamer_s_Resume.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-xs font-mono text-[#3B82F6] hover:underline hidden sm:inline-flex items-center gap-1"
+                >
+                  <FileText className="w-3.5 h-3.5" />
+                  View Raw PDF
+                </a>
+              </div>
+              <div className="flex items-center gap-2">
+                <a
+                  href="/Thamer_s_Resume.pdf"
+                  download="Thamer_Almaqhawi_Resume.pdf"
+                  className="px-4 py-2 rounded-xl bg-[#FFD84D] hover:bg-[#FFE37A] text-[#1A1A1A] font-extrabold font-heading text-sm transition-colors cursor-pointer inline-flex items-center gap-1.5 border border-[#1A1A1A]"
+                >
+                  <Download className="w-4 h-4" />
+                  Download Resume (.PDF)
+                </a>
+                <button
+                  onClick={onClose}
+                  className="px-5 py-2 rounded-xl bg-[#1A1A1A] text-white hover:bg-[#3B82F6] font-extrabold font-heading text-sm transition-colors cursor-pointer"
+                >
+                  Close CV
+                </button>
+              </div>
             </div>
           </motion.div>
         </div>

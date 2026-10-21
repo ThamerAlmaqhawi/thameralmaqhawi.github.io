@@ -62,6 +62,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
             <h2 className="text-xs sm:text-2xl md:text-3xl font-extrabold font-heading text-[#1A1A1A] leading-tight">
               Co-Founder & CTO @ Fernas
             </h2>
+            <p className="text-[8px] sm:text-xs font-mono font-semibold text-[#1A1A1A]/80 mt-0.5">
+              Venture Studio · 6 Projects & 2 Labs Researches
+            </p>
             <div className="mt-1.5 sm:mt-2.5 pt-1.5 sm:pt-2.5 border-t border-[#1A1A1A]/20">
               <p className="text-[10px] sm:text-base md:text-lg font-bold font-heading text-[#1A1A1A]/90 leading-snug">
                 Computer Science @ KFUPM
