@@ -63,7 +63,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
               Co-Founder & CTO @ Fernas
             </h2>
             <p className="text-[8px] sm:text-xs font-mono font-semibold text-[#1A1A1A]/80 mt-0.5">
-              Venture Studio · 6 Projects & 2 Labs Researches
+              CEO @ Darajah (DVF) · Post-Quantum & Medical AI Researcher
             </p>
             <div className="mt-1.5 sm:mt-2.5 pt-1.5 sm:pt-2.5 border-t border-[#1A1A1A]/20">
               <p className="text-[10px] sm:text-base md:text-lg font-bold font-heading text-[#1A1A1A]/90 leading-snug">
@@ -139,13 +139,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenChat, onOpenCV }) => {
           <div className="flex flex-col justify-center text-left min-w-0">
             <div className="inline-flex items-center gap-1.5 text-[9px] sm:text-xs font-mono font-bold text-[#3B82F6] uppercase mb-0.5 sm:mb-1">
               <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-500"></span>
-              CO-FOUNDER & CTO · SOFTWARE ENGINEER
+              RESEARCHER · CTO · SOFTWARE ENGINEER
             </div>
             <h3 className="text-xs sm:text-xl md:text-2xl font-bold font-heading text-[#1A1A1A] leading-snug mb-0.5 sm:mb-1.5">
-              Building practical software with clean architectures.
+              Post-quantum security, medical AI &amp; fintech systems.
             </h3>
             <p className="text-[10px] sm:text-sm text-[#1A1A1A]/80 leading-relaxed font-sans line-clamp-2 sm:line-clamp-none">
-              Passionate about backends, algorithms, AI systems, and creating software that serves communities effectively.
+              Researching post-quantum biometrics &amp; privacy-preserving medical AI at KFUPM while building ventures at Fernas and Darajah (DVF). 9th Nationally in Aramco × Immersive CTF.
             </p>
           </div>
         </div>

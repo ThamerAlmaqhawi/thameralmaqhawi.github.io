@@ -1,5 +1,5 @@
 import React from 'react';
-import { FileText, Linkedin, Mail, Sparkles, Terminal } from 'lucide-react';
+import { FileText, Linkedin, Github, Mail, Sparkles, Terminal } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 interface HeaderProps {
@@ -59,6 +59,17 @@ export const Header: React.FC<HeaderProps> = ({ onOpenChat, onOpenCV, onOpenTerm
             <Mail className="w-3.5 h-3.5" />
             <span>{emailCopied ? "Copied!" : "Email"}</span>
           </button>
+
+          <a
+            href={PERSONAL_INFO.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden lg:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-[#1A1A1A] bg-white hover:bg-[#ECECE8] transition-colors text-[11px] font-sans font-semibold tracking-normal uppercase"
+            title="GitHub Profile"
+          >
+            <Github className="w-3.5 h-3.5 text-[#1A1A1A]" />
+            <span>GitHub</span>
+          </a>
 
           <a
             href={PERSONAL_INFO.linkedin}

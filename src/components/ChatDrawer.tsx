@@ -15,7 +15,7 @@ export const ChatDrawer: React.FC<ChatDrawerProps> = ({ isOpen, onClose }) => {
     {
       id: 'welcome',
       role: 'assistant',
-      content: "Hello! I'm Thamer's personal AI Assistant. Ask me anything about his new venture Fernas (Co-Founder & CTO), software projects, experience at HungerStation, CS journey at KFUPM, standardized scores (1510 SAT with 800 Math), or technical skills.",
+      content: "Hello! I'm Thamer's personal AI Assistant. Ask me anything about his research in Post-Quantum Biometrics & Medical AI (SMAIL), his ventures Fernas (Co-Founder & CTO) & Darajah (CEO, DVF), projects (Haq, MenaBonka, KFUPM Masar, DN Watch, labunc), HungerStation internship, 9th Place Aramco CTF honor, or KFUPM CS journey.",
       timestamp: new Date()
     }
   ]);
@@ -123,22 +123,28 @@ export const ChatDrawer: React.FC<ChatDrawerProps> = ({ isOpen, onClose }) => {
           {/* Quick Prompts */}
           <div className="p-2.5 bg-[#ECECE8] border-b border-[#1A1A1A]/20 flex gap-1.5 overflow-x-auto text-[11px] font-mono shrink-0 no-scrollbar">
             <button
+              onClick={() => sendQuery("Tell me about Thamer's research in Post-Quantum Biometrics and Medical AI.")}
+              className="px-2.5 py-1 rounded bg-white border border-[#1A1A1A]/30 hover:border-[#1A1A1A] whitespace-nowrap cursor-pointer hover:bg-[#FFD84D]/20 transition-colors font-bold"
+            >
+              🔬 Research
+            </button>
+            <button
               onClick={() => sendQuery("What are Thamer's key projects?")}
               className="px-2.5 py-1 rounded bg-white border border-[#1A1A1A]/30 hover:border-[#1A1A1A] whitespace-nowrap cursor-pointer hover:bg-[#FFD84D]/20 transition-colors font-bold"
             >
               🚀 Key Projects
             </button>
             <button
-              onClick={() => sendQuery("Tell me about Thamer's work experience and leadership.")}
+              onClick={() => sendQuery("Tell me about Thamer's ventures (Darajah, Fernas) and work experience.")}
               className="px-2.5 py-1 rounded bg-white border border-[#1A1A1A]/30 hover:border-[#1A1A1A] whitespace-nowrap cursor-pointer hover:bg-[#FFD84D]/20 transition-colors font-bold"
             >
-              💼 Experience
+              💼 Ventures &amp; Experience
             </button>
             <button
-              onClick={() => sendQuery("What is Thamer's academic background at KFUPM and SAT score?")}
+              onClick={() => sendQuery("What is Thamer's academic background, CTF honor, and SAT score?")}
               className="px-2.5 py-1 rounded bg-white border border-[#1A1A1A]/30 hover:border-[#1A1A1A] whitespace-nowrap cursor-pointer hover:bg-[#FFD84D]/20 transition-colors font-bold"
             >
-              🎓 Education & SAT
+              🎓 Education &amp; Honors
             </button>
             <button
               onClick={() => sendQuery("How can I contact and connect with Thamer?")}

@@ -65,15 +65,16 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
             <p className="text-[#FFD84D] font-bold">Available Terminal Commands:</p>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 py-1 text-gray-300">
               <div><span className="text-emerald-400 font-bold">bio</span> - Short summary</div>
-              <div><span className="text-emerald-400 font-bold">education</span> - KFUPM & High School</div>
-              <div><span className="text-emerald-400 font-bold">sat</span> - SAT & IELTS scores</div>
-              <div><span className="text-emerald-400 font-bold">projects</span> - 4 Core Projects</div>
-              <div><span className="text-emerald-400 font-bold">experience</span> - Internships & Roles</div>
-              <div><span className="text-emerald-400 font-bold">skills</span> - Languages & Frameworks</div>
-              <div><span className="text-emerald-400 font-bold">certifications</span> - Harvard CS50</div>
-              <div><span className="text-emerald-400 font-bold">contact</span> - Email & LinkedIn</div>
+              <div><span className="text-emerald-400 font-bold">research</span> - PQFC &amp; SMAIL Labs</div>
+              <div><span className="text-emerald-400 font-bold">education</span> - KFUPM &amp; High School</div>
+              <div><span className="text-emerald-400 font-bold">sat</span> - SAT &amp; IELTS scores</div>
+              <div><span className="text-emerald-400 font-bold">projects</span> - Featured Projects</div>
+              <div><span className="text-emerald-400 font-bold">experience</span> - Research &amp; Ventures</div>
+              <div><span className="text-emerald-400 font-bold">skills</span> - Languages &amp; Tools</div>
+              <div><span className="text-emerald-400 font-bold">certifications</span> - CTF &amp; IBM SkillsBuild</div>
+              <div><span className="text-emerald-400 font-bold">contact</span> - Email, GitHub &amp; LinkedIn</div>
               <div><span className="text-emerald-400 font-bold">cv</span> - Open Full CV</div>
-              <div><span className="text-emerald-400 font-bold">fernas</span> - Fernas Studio & Labs</div>
+              <div><span className="text-emerald-400 font-bold">fernas</span> - Fernas Studio &amp; Labs</div>
               <div><span className="text-emerald-400 font-bold">ai</span> - Launch Gemini AI Chat</div>
               <div><span className="text-emerald-400 font-bold">clear</span> - Clear Screen</div>
               <div><span className="text-emerald-400 font-bold">whoami</span> - User Identity</div>
@@ -82,19 +83,36 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
         );
         break;
 
+      case 'research':
+        outputNode = (
+          <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-2">
+            <p className="text-[#FFD84D] font-bold">🔬 Research Experience:</p>
+            <div className="border-l-2 border-purple-400 pl-2 space-y-1">
+              <p className="font-bold text-white">Student Researcher, Post-Quantum Biometrics (Aug 2026 – Present)</p>
+              <p className="text-gray-400 text-xs">Supervised by Dr. Alawi Al-Saggaf, KFUPM</p>
+              <p className="text-gray-300">• PQFC iris (99.78% acc, FAR &lt; 0.1% on 20k images) &amp; fingerprint (EER 7.03% → 3.44% on 2,688 images).</p>
+              <p className="text-gray-300">• Tested NIST FIPS 203 (ML-KEM) alongside RSA in a user login system.</p>
+            </div>
+            <div className="border-l-2 border-emerald-400 pl-2 space-y-1">
+              <p className="font-bold text-white">Researcher, Specialized Medical AI Lab (SMAIL) (Dec 2026 – Present)</p>
+              <p className="text-gray-300">• Privacy-preserving home fall detection working in poor light and clutter without sending raw video off-device.</p>
+            </div>
+          </div>
+        );
+        break;
+
       case 'fernas':
         outputNode = (
           <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-2">
-            <p className="text-[#FFD84D] font-bold">🚀 Fernas · Venture Studio & FernasLabs</p>
-            <p className="text-white">Role: <span className="text-emerald-400 font-bold">Co-Founder & CTO</span></p>
+            <p className="text-[#FFD84D] font-bold">🚀 Fernas · Venture Studio &amp; FernasLabs</p>
+            <p className="text-white">Role: <span className="text-emerald-400 font-bold">Co-Founder &amp; CTO (June 2026 – Present)</span></p>
             <div className="border-l-2 border-[#3B82F6] pl-2 space-y-1">
-              <p className="text-[#3B82F6] font-bold">Studio Projects (6):</p>
-              <p className="text-gray-300">• LinkU, MenaBonka, KFUPM Masar, Scalendars, Haq (FinTech), Research Prototype</p>
+              <p className="text-[#3B82F6] font-bold">Studio Products (6):</p>
+              <p className="text-gray-300">• Haq, MenaBonka, LinkU, KFUPM Masar, Scalendars, Prototype</p>
             </div>
             <div className="border-l-2 border-purple-400 pl-2 space-y-1">
               <p className="text-purple-400 font-bold">FernasLabs Research (2):</p>
-              <p className="text-gray-300">• Post-Quantum Computing (البوست كوانتم كمبيوتر)</p>
-              <p className="text-gray-300">• Deep-Tech Prototype</p>
+              <p className="text-gray-300">• Post-Quantum Computing &amp; Deep-Tech Prototype</p>
             </div>
           </div>
         );
@@ -104,7 +122,8 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
         outputNode = (
           <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-1">
             <p className="text-[#FFD84D] font-bold">Thamer Almaqhawi</p>
-            <p>Co-Founder & CTO @ Fernas · Computer Science Student @ KFUPM</p>
+            <p>Co-Founder &amp; CTO @ Fernas · CEO &amp; Co-Founder @ Darajah (DVF) · CS @ KFUPM</p>
+            <p className="text-purple-300">Researcher: Post-Quantum Biometrics (KFUPM) &amp; Medical AI (SMAIL)</p>
             <p className="text-[#3B82F6]">Motto: {PERSONAL_INFO.motto}</p>
           </div>
         );
@@ -154,7 +173,7 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
       case 'experience':
         outputNode = (
           <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-2">
-            <p className="text-[#FFD84D] font-bold">💼 Work & Leadership Experience:</p>
+            <p className="text-[#FFD84D] font-bold">💼 Research, Ventures &amp; Experience:</p>
             {EXPERIENCES.map((e) => (
               <div key={e.id} className="border-l-2 border-[#3B82F6] pl-2">
                 <p className="font-bold text-white">{e.role} <span className="text-gray-400">({e.date})</span></p>
@@ -169,9 +188,10 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
         outputNode = (
           <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-1">
             <p className="text-[#FFD84D] font-bold">🛠 Technical Skills:</p>
-            <p><span className="text-emerald-400">Languages:</span> {PERSONAL_INFO.skills.languages.join(', ')}</p>
-            <p><span className="text-emerald-400">Tech Stack:</span> {PERSONAL_INFO.skills.technologies.join(', ')}</p>
-            <p><span className="text-emerald-400">Specializations:</span> {PERSONAL_INFO.skills.areas.join(', ')}</p>
+            <p><span className="text-emerald-400">Programming:</span> {PERSONAL_INFO.skills.languages.join(', ')}</p>
+            <p><span className="text-emerald-400">Tools:</span> {PERSONAL_INFO.skills.technologies.join(', ')}</p>
+            <p><span className="text-emerald-400">Areas:</span> {PERSONAL_INFO.skills.areas.join(', ')}</p>
+            <p><span className="text-emerald-400">Languages:</span> {PERSONAL_INFO.skills.spokenLanguages.join(', ')}</p>
           </div>
         );
         break;
@@ -179,7 +199,7 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
       case 'certifications':
         outputNode = (
           <div className="text-xs sm:text-sm font-mono text-gray-300 space-y-1">
-            <p className="text-[#FFD84D] font-bold">📜 Certifications & Honors:</p>
+            <p className="text-[#FFD84D] font-bold">🏆 Honors &amp; Certifications:</p>
             {PERSONAL_INFO.certifications.map((c, idx) => (
               <p key={idx}>• <span className="text-white font-bold">{c.issuer}:</span> {c.title}</p>
             ))}
@@ -194,6 +214,7 @@ export const CLITerminal: React.FC<CLITerminalProps> = ({ isOpen, onClose, onOpe
             <p>• Email: <a href={`mailto:${PERSONAL_INFO.email}`} className="text-[#3B82F6] underline">{PERSONAL_INFO.email}</a></p>
             <p>• Phone: <span className="text-white">{PERSONAL_INFO.phone}</span></p>
             <p>• LinkedIn: <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer" className="text-[#3B82F6] underline">{PERSONAL_INFO.linkedin}</a></p>
+            <p>• GitHub: <a href={PERSONAL_INFO.github} target="_blank" rel="noreferrer" className="text-[#3B82F6] underline">{PERSONAL_INFO.github}</a></p>
           </div>
         );
         break;

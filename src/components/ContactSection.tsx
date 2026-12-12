@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Linkedin, Copy, Check, ArrowUpRight, FileText } from 'lucide-react';
+import { Mail, Linkedin, Github, Copy, Check, ArrowUpRight, FileText } from 'lucide-react';
 import { motion } from 'motion/react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
@@ -49,6 +49,18 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onCopyEmail, ema
           >
             <Linkedin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#FFD84D]" />
             <span>LinkedIn</span>
+            <ArrowUpRight className="w-3 h-3 sm:w-4 sm:h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </a>
+
+          {/* GitHub Button */}
+          <a
+            href={PERSONAL_INFO.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="col-span-2 sm:col-auto flex items-center justify-center gap-1.5 px-3 py-2 sm:px-6 sm:py-3 rounded-lg sm:rounded-xl border border-[#1A1A1A] bg-white text-[#1A1A1A] hover:bg-[#ECECE8] font-heading font-extrabold text-[11px] sm:text-sm shadow-[2px_2px_0px_#1A1A1A] sm:shadow-[3px_3px_0px_#1A1A1A] transition-colors group"
+          >
+            <Github className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#1A1A1A]" />
+            <span>GitHub</span>
             <ArrowUpRight className="w-3 h-3 sm:w-4 sm:h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
           </a>
 
